@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Completion check",
+    "description": "Opt in per conversation to a bounded end-of-task review. The existing model checks the original objective and recent evidence. The same agent may continue once; uncertainty or an actual blocker leaves the turn closed. No subagent or permission changes."
+  }
+}

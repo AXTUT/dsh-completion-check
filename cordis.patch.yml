@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-completion-check
+      name: dsh-completion-check
