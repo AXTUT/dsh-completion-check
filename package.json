@@ -1,24 +1,58 @@
 {
   "name": "dsh-completion-check",
-  "version": "1.0.1",
-  "private": true,
+  "version": "1.0.2",
   "description": "Optional, bounded end-of-task review for the current DSH agent.",
   "type": "module",
-  "engines": { "dsh": ">=0.2.2-rc.5 <0.2.3-0", "node": ">=22" },
+  "engines": {
+    "dsh": ">=0.2.2-rc.5 <0.2.3-0",
+    "node": ">=22"
+  },
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",
     "./icon": "./icon.svg",
     "./locale/*.json": "./locale/*.json"
   },
-  "files": ["index.js", "client.js", "preferences.js", "controller.js", "evidence.js", "audit.js", "icon.svg", "locale/*.json", "cordis.patch.yml"],
-  "dependencies": { "zod": "4.6.6" },
-  "dsh": {
-    "bundle": { "patch": "./cordis.patch.yml" },
-    "client": { "platform": "web", "immediately": true, "inject": ["@deepseek-ai/dsh-client-ui-conversation"] }
+  "files": [
+    "index.js",
+    "client.js",
+    "preferences.js",
+    "controller.js",
+    "evidence.js",
+    "audit.js",
+    "icon.svg",
+    "locale/*.json",
+    "cordis.patch.yml"
+  ],
+  "dependencies": {
+    "zod": "4.6.6"
   },
-  "scripts": {
-    "check": "node --check index.js && node --check client.js && node --check preferences.js && node --check evidence.js && node --check controller.js && node --check audit.js",
-    "test": "node --test"
-  }
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AXTUT/dsh-completion-check.git"
+  },
+  "homepage": "https://github.com/AXTUT/dsh-completion-check#readme",
+  "bugs": {
+    "url": "https://github.com/AXTUT/dsh-completion-check/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "dsh",
+    "结束检查",
+    "completion-check",
+    "task-review"
+  ]
 }
